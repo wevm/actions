@@ -1,5 +1,20 @@
 # @wevm/actions
 
+## 1.0.5
+
+### Patch Changes
+
+- e347f2d: Update vendored `davelosert/vitest-coverage-report-action/v2.13.1` to `v2.13.2` (74c2d9210b4fc44c84d8213f61d7ec99837b7aa0).
+- 79a8656: Update vendored `docker/login-action/v4.6.0` to `v4.8.0` (8aa5831fb8d48d8f76594c7ddde61ae58019f550).
+- 7c57521: Update vendored `dtolnay/rust-toolchain/rev-b725eda52536` to `stable` (39008827e6b4319a349e9a42dfc90579dd25f1ca).
+- a5b4c7a: Update vendored `ossf/scorecard-action/v2.4.1` to `v2.6.0` (23f22cd43608bae7a1f1fa2603d7314dee9538a5).
+- a5b4c7a: Update vendored `ossf/scorecard-action/v2.5.0` to `v2.6.0` (23f22cd43608bae7a1f1fa2603d7314dee9538a5).
+- 2d6ea37: Update vendored `peter-evans/create-pull-request/v8.1.1` to `v8.1.2` (15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8).
+- 87302f7: Update vendored `pnpm/action-setup/v6` to `v6.1.1` (73e46992e05b19abd31f2f3c20e0e7370d762115).
+- ca3e049: Update vendored `taiki-e/install-action/v2.86.1` to `v2.90.3` (cfdb7ed4ccc7c7dce37759eae89dc5674b469b39).
+- b13be06: Update vendored `zizmorcore/zizmor-action/v0.5.4` to `v0.8.1` (45d7276c9ca790aabd705e31ca99c6185c3e76dd).
+- b13be06: Update vendored `zizmorcore/zizmor-action/v0.7.0` to `v0.8.1` (45d7276c9ca790aabd705e31ca99c6185c3e76dd).
+
 ## 1.0.4
 
 ### Patch Changes

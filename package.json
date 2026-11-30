@@ -1,7 +1,7 @@
 {
   "name": "@wevm/actions",
   "private": true,
-  "version": "1.0.4",
+  "version": "1.0.5",
   "scripts": {
     "changeset": "changeset",
     "version:release": "node .github/scripts/version.mjs"
