@@ -157,6 +157,15 @@ actions:
     upstream: benchmark-action/github-action-benchmark
     strip_dev_dependencies: true
 
+  - name: browser-actions/setup-chrome/v1.7.3
+    ref: v1.7.3
+    ref_type: tag
+    sha: c785b87e244131f27c9f19c1a33e2ead956ab7ce
+    exclude: []
+    notes: >-
+      Node action; runs index.js. Consumers: zepto.
+    upstream: browser-actions/setup-chrome
+
   - name: changesets/action/abitype
     ref: ae32849d5ba541f9ae29e40e22a623bc13562f51
     ref_type: commit
@@ -210,6 +219,29 @@ actions:
       **/*.d.ts, **/*.test.*, **/*.ts, scripts/, types/
     upstream: changesets/action
 
+  - name: changesets/action/v1
+    ref: v1.9.0
+    ref_type: tag
+    sha: a45c4d594aa4e2c509dc14a9f2b3b67ba3780d0d
+    upstream: changesets/action
+    strip_dev_dependencies: true
+    exclude:
+      - src/
+      - tsconfig*.json
+      - pnpm-lock.yaml
+      - .node-version
+      - CHANGELOG*
+      - '**/*.test.*'
+      - '**/*.ts'
+      - .oxfmtrc.json
+      - pr-comment/
+      - pr-status/
+      - rolldown.config.js
+      - scripts/
+    notes: >-
+      Shared Changesets CLI v2 action. Tracks v1 releases; runtime snapshot uses the same exclusions
+      as the frozen wagmi slot. Upstream build/test dependencies are not installed.
+
   - name: changesets/action/v1.7.0
     ref: 6a0a831ff30acef54f2c6aa1cbbc1096b066edaf
     ref_type: commit
@@ -234,6 +266,30 @@ actions:
       **/*.d.ts, **/*.test.*, **/*.ts, scripts/, types/ Consumers: curl.md.
     upstream: changesets/action
     strip_dev_dependencies: true
+
+  - name: changesets/action/v2
+    ref: v2.1.2
+    ref_type: tag
+    sha: ae32849d5ba541f9ae29e40e22a623bc13562f51
+    upstream: changesets/action
+    strip_dev_dependencies: true
+    exclude:
+      - src/
+      - tsconfig*.json
+      - pnpm-lock.yaml
+      - .node-version
+      - CHANGELOG*
+      - '**/*.test.*'
+      - '**/*.ts'
+      - .oxfmtrc.json
+      - pr-comment/
+      - pr-status/
+      - rolldown.config.js
+      - scripts/
+      - select-mode/
+    notes: >-
+      Shared Changesets CLI v3 action. Tracks v2 releases; runtime snapshot uses the same exclusions
+      as the frozen abitype slot. Upstream build/test dependencies are not installed.
 
   - name: changesets/action/viem
     ref: 06245a4e0a36c064a573d4150030f5ec548e4fcc
@@ -283,53 +339,6 @@ actions:
       .node-version, CHANGELOG*, **/*.test.*, **/*.ts, .oxfmtrc.json, pr-comment/, pr-status/,
       rolldown.config.js, scripts/
     upstream: changesets/action
-
-  - name: changesets/action/v1
-    ref: v1.9.0
-    ref_type: tag
-    sha: a45c4d594aa4e2c509dc14a9f2b3b67ba3780d0d
-    upstream: changesets/action
-    strip_dev_dependencies: true
-    exclude:
-      - src/
-      - tsconfig*.json
-      - pnpm-lock.yaml
-      - .node-version
-      - CHANGELOG*
-      - '**/*.test.*'
-      - '**/*.ts'
-      - .oxfmtrc.json
-      - pr-comment/
-      - pr-status/
-      - rolldown.config.js
-      - scripts/
-    notes: >-
-      Shared Changesets CLI v2 action. Tracks v1 releases; runtime snapshot uses the same exclusions
-      as the frozen wagmi slot. Upstream build/test dependencies are not installed.
-
-  - name: changesets/action/v2
-    ref: v2.1.2
-    ref_type: tag
-    sha: ae32849d5ba541f9ae29e40e22a623bc13562f51
-    upstream: changesets/action
-    strip_dev_dependencies: true
-    exclude:
-      - src/
-      - tsconfig*.json
-      - pnpm-lock.yaml
-      - .node-version
-      - CHANGELOG*
-      - '**/*.test.*'
-      - '**/*.ts'
-      - .oxfmtrc.json
-      - pr-comment/
-      - pr-status/
-      - rolldown.config.js
-      - scripts/
-      - select-mode/
-    notes: >-
-      Shared Changesets CLI v3 action. Tracks v2 releases; runtime snapshot uses the same exclusions
-      as the frozen abitype slot. Upstream build/test dependencies are not installed.
 
   - name: cloudflare/wrangler-action/rev-9acf94ace14e
     ref: v3.15.0
@@ -648,6 +657,17 @@ actions:
       Consumers: viem.
     upstream: foundry-rs/foundry-toolchain
     strip_dev_dependencies: true
+
+  - name: ikalnytskyi/action-setup-postgres/v8
+    ref: v8
+    ref_type: tag
+    sha: c4dda34aae1c821e3a771b68b73b13af3198a7ee
+    exclude:
+      - '**'
+    notes: >-
+      Composite action; every step is inline, only action.yml is loaded. excluded: everything except
+      action.yml and LICENSE Consumers: zepto.
+    upstream: ikalnytskyi/action-setup-postgres
 
   - name: jdx/mise-action/v4.2.5
     ref: v4.3.0

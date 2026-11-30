@@ -93,13 +93,14 @@ The `lock-issue-v5.yml` and other older vendor paths remain available while cons
 | [`autofix-ci/action/v1.3.2`](https://github.com/autofix-ci/action/blob/c5b2d67aa2274e7b5a18224e8171550871fc7e4a/README.md) | v1.3.4 (`c5b2d67`) | Automatically fix formatting/lint issues in pull requests |
 | [`awalsh128/cache-apt-pkgs-action/rev-553a35bb8ebd`](https://github.com/awalsh128/cache-apt-pkgs-action/blob/553a35bb8ebd9fcabcb1c9451aa4c98e1b4ca8a9/README.md) | latest (`553a35b`) | Install APT based packages and cache them for future runs. |
 | [`benchmark-action/github-action-benchmark/v1.22.2`](https://github.com/benchmark-action/github-action-benchmark) | v1.22.2 (`4322e57`) | Continuous Benchmark using GitHub pages as dash board for keeping performance |
+| [`browser-actions/setup-chrome/v1.7.3`](https://github.com/browser-actions/setup-chrome/blob/c785b87e244131f27c9f19c1a33e2ead956ab7ce/README.md) | v1.7.3 (`c785b87`) | Install and setup Google Chrome and Chromium |
 | [`changesets/action/abitype`](https://github.com/changesets/action/blob/ae32849d5ba541f9ae29e40e22a623bc13562f51/README.md) | `ae32849` | A GitHub action to automate releases with Changesets |
 | [`changesets/action/ox`](https://github.com/changesets/action/blob/e0145edc7d9d8679003495b11f87bd8ef63c0cba/README.md) | `e0145ed` | A GitHub action to automate releases with Changesets |
+| [`changesets/action/v1`](https://github.com/changesets/action/blob/a45c4d594aa4e2c509dc14a9f2b3b67ba3780d0d/README.md) | v1.9.0 (`a45c4d5`) | A GitHub action to automate releases with Changesets |
 | [`changesets/action/v1.7.0`](https://github.com/changesets/action/blob/6a0a831ff30acef54f2c6aa1cbbc1096b066edaf/README.md) | `6a0a831` | A GitHub action to automate releases with Changesets |
+| [`changesets/action/v2`](https://github.com/changesets/action/blob/ae32849d5ba541f9ae29e40e22a623bc13562f51/README.md) | v2.1.2 (`ae32849`) | A GitHub action to automate releases with Changesets |
 | [`changesets/action/viem`](https://github.com/changesets/action/blob/06245a4e0a36c064a573d4150030f5ec548e4fcc/README.md) | `06245a4` | A GitHub action to automate releases with Changesets |
 | [`changesets/action/wagmi`](https://github.com/changesets/action/blob/a45c4d594aa4e2c509dc14a9f2b3b67ba3780d0d/README.md) | `a45c4d5` | A GitHub action to automate releases with Changesets |
-| [`changesets/action/v1`](https://github.com/changesets/action/blob/a45c4d594aa4e2c509dc14a9f2b3b67ba3780d0d/README.md) | v1.9.0 (`a45c4d5`) | A GitHub action to automate releases with Changesets |
-| [`changesets/action/v2`](https://github.com/changesets/action/blob/ae32849d5ba541f9ae29e40e22a623bc13562f51/README.md) | v2.1.2 (`ae32849`) | A GitHub action to automate releases with Changesets |
 | [`cloudflare/wrangler-action/rev-9acf94ace14e`](https://github.com/cloudflare/wrangler-action) | v3.15.0 (`9acf94a`) | Deploy your Cloudflare projects from GitHub using Wrangler |
 | [`cloudflare/wrangler-action/v3.14.1`](https://github.com/cloudflare/wrangler-action) | v3.15.0 (`9acf94a`) | Deploy your Cloudflare projects from GitHub using Wrangler |
 | [`cloudflare/wrangler-action/v4.0.0`](https://github.com/cloudflare/wrangler-action/blob/953926a2e2182532811c01a25e53647d93bf07c0/README.md) | v4.1.3 (`953926a`) | Deploy your Cloudflare projects from GitHub using Wrangler |
@@ -119,6 +120,7 @@ The `lock-issue-v5.yml` and other older vendor paths remain available while cons
 | [`foundry-rs/foundry-toolchain/v1.5.0`](https://github.com/foundry-rs/foundry-toolchain/blob/dba66c27052e63476d886f22216e119ba7e615bf/README.md) | v1.9.2 (`dba66c2`) | Install Foundry |
 | [`foundry-rs/foundry-toolchain/v1.6.0`](https://github.com/foundry-rs/foundry-toolchain/blob/dba66c27052e63476d886f22216e119ba7e615bf/README.md) | v1.9.2 (`dba66c2`) | Install Foundry |
 | [`foundry-rs/foundry-toolchain/v1.9.2`](https://github.com/foundry-rs/foundry-toolchain/blob/dba66c27052e63476d886f22216e119ba7e615bf/README.md) | v1.9.2 (`dba66c2`) | Install Foundry |
+| [`ikalnytskyi/action-setup-postgres/v8`](https://github.com/ikalnytskyi/action-setup-postgres/blob/c4dda34aae1c821e3a771b68b73b13af3198a7ee/README.md) | v8 (`c4dda34`) | Setup a preinstalled PostgreSQL server. |
 | [`jdx/mise-action/v4.2.5`](https://github.com/jdx/mise-action/blob/c2a87611a18de5b3828c5652fe268e992400cb5c/README.md) | v4.3.0 (`c2a8761`) | Actions for working with mise runtime manager |
 | [`marocchino/sticky-pull-request-comment/v2.9.4`](https://github.com/marocchino/sticky-pull-request-comment/blob/773744901bac0e8cbb5a0dc842800d45e9b2b405/README.md) | v2.9.4 (`7737449`) | Create comment on pull request, if exists update that comment. |
 | [`nick-fields/retry/rev-ad984534de44`](https://github.com/nick-fields/retry/blob/ad984534de44a9489a53aefd81eb77f87c70dc60/README.md) | v4.0.0 (`ad98453`) | Retry a step on failure or timeout |
