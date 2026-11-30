@@ -51,7 +51,7 @@ jobs:
           tar -xzf "$RUNNER_TEMP/actionlint.tar.gz" -C "$RUNNER_TEMP" actionlint
           "$RUNNER_TEMP/actionlint" .github/workflows/*.yml
       - name: Scan first-party workflows and actions
-        uses: wevm/actions/vendor/zizmorcore/zizmor-action/v0.7.0@9bf103bd47b43c77baa02648201039b6ef3d713b
+        uses: wevm/actions/vendor/zizmorcore/zizmor-action/v0.7.0@df23b93f707e67d22f284e171d1cba1aebc1e3ff
         with:
           inputs: .github/workflows .github/actions
           version: 1.31.0
