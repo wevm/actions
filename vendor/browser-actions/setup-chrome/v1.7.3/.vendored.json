@@ -1,0 +1,12 @@
+{
+  "upstream": "https://github.com/browser-actions/setup-chrome",
+  "ref": "v1.7.3",
+  "ref_type": "tag",
+  "sha": "c785b87e244131f27c9f19c1a33e2ead956ab7ce",
+  "upstream_commit_date": "2025-01-25T09:35:04Z",
+  "readme_url": "https://github.com/browser-actions/setup-chrome/blob/c785b87e244131f27c9f19c1a33e2ead956ab7ce/README.md",
+  "description": "Install and setup Google Chrome and Chromium",
+  "consume_as": "wevm/actions/vendor/browser-actions/setup-chrome/v1.7.3@<reviewed-sha>",
+  "files_removed": 1,
+  "nested_rewrites": []
+}
