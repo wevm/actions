@@ -447,9 +447,9 @@ actions:
     upstream: codecov/codecov-action
 
   - name: davelosert/vitest-coverage-report-action/v2.13.1
-    ref: v2.13.1
+    ref: v2.13.2
     ref_type: tag
-    sha: 8f86cfb56ed6d5613ea8cdc5259f207fbfd51ece
+    sha: 74c2d9210b4fc44c84d8213f61d7ec99837b7aa0
     exclude:
       - src/
       - test/
@@ -524,9 +524,9 @@ actions:
     upstream: dessant/lock-threads
 
   - name: docker/login-action/v4.6.0
-    ref: v4.7.0
+    ref: v4.8.0
     ref_type: tag
-    sha: 81c6f93d4bc991e510b342a00b419b3bb4efc5c6
+    sha: 8aa5831fb8d48d8f76594c7ddde61ae58019f550
     exclude:
       - src/
       - __tests__/
@@ -589,7 +589,7 @@ actions:
   - name: dtolnay/rust-toolchain/rev-b725eda52536
     ref: stable
     ref_type: branch
-    sha: b725eda525362e7cf34af9a7243cac1e3f01a7ec
+    sha: 39008827e6b4319a349e9a42dfc90579dd25f1ca
     exclude:
       - '**'
     notes: >-
@@ -738,9 +738,9 @@ actions:
     strip_dev_dependencies: true
 
   - name: ossf/scorecard-action/v2.4.1
-    ref: v2.5.0
+    ref: v2.6.0
     ref_type: tag
-    sha: fa7117db83c52d787ae5a89f350999701505d78e
+    sha: 23f22cd43608bae7a1f1fa2603d7314dee9538a5
     exclude:
       - '**'
     notes: >-
@@ -779,9 +779,9 @@ actions:
     strip_dev_dependencies: true
 
   - name: peter-evans/create-pull-request/v8.1.1
-    ref: v8.1.1
+    ref: v8.1.2
     ref_type: tag
-    sha: 5f6978faf089d4d20b00c7766989d076bb2fc7f1
+    sha: 15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8
     exclude:
       - src/
       - __test__/
@@ -838,9 +838,9 @@ actions:
     upstream: pnpm/action-setup
 
   - name: pnpm/action-setup/v6
-    ref: v6.1.0
+    ref: v6.1.1
     ref_type: tag
-    sha: ea17c68df8912ef543352723c149a84f56e3d413
+    sha: 73e46992e05b19abd31f2f3c20e0e7370d762115
     strip_dev_dependencies: true
     exclude:
       - src/
@@ -931,9 +931,9 @@ actions:
     strip_dev_dependencies: true
 
   - name: taiki-e/install-action/v2.86.1
-    ref: v2.89.0
+    ref: v2.90.3
     ref_type: tag
-    sha: 1919c4a95903d2c33e4a221102edca87309fc14b
+    sha: cfdb7ed4ccc7c7dce37759eae89dc5674b469b39
     exclude: []
     notes: >-
       whole repository kept (apart from repo-wide defaults): action.yml uses the action directory
@@ -951,9 +951,9 @@ actions:
     upstream: zizmorcore/zizmor-action
 
   - name: zizmorcore/zizmor-action/v0.7.0
-    ref: v0.8.0
+    ref: v0.8.1
     ref_type: tag
-    sha: 53290badfa369cb0bf7ad16342cb62c2fa47ac7b
+    sha: 45d7276c9ca790aabd705e31ca99c6185c3e76dd
     exclude: []
     notes: >-
       whole repository kept (apart from repo-wide defaults): action.yml uses the action directory
