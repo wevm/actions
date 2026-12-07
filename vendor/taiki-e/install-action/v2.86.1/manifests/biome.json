@@ -2,13 +2,127 @@
   "rust_crate": null,
   "template": null,
   "latest": {
-    "version": "2.6.6"
+    "version": "2.6.9"
   },
   "2": {
-    "version": "2.6.6"
+    "version": "2.6.9"
   },
   "2.6": {
-    "version": "2.6.6"
+    "version": "2.6.9"
+  },
+  "2.6.9": {
+    "x86_64_linux_musl": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.9/biome-linux-x64-musl",
+      "etag": "0x8DF4A3D9CB1A3D3",
+      "hash": "b39d1fcf5972f7975edec75ca378be0c8241200292ae05c8b6aeec638354f4fb",
+      "bin": "biome"
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.9/biome-darwin-x64",
+      "etag": "0x8DF4A3D9C6BE8AD",
+      "hash": "3613b6c703fdbbdb6353a350f245de8910dd81cf5af292b7df39054ea003a739",
+      "bin": "biome"
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.9/biome-win32-x64.exe",
+      "etag": "0x8DF4A3D9CEBE3AF",
+      "hash": "12ecf4622bd324046a4e2f0f469fb7c79254d77280277082a187183fa591b48a",
+      "bin": "biome.exe"
+    },
+    "aarch64_linux_musl": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.9/biome-linux-arm64-musl",
+      "etag": "0x8DF4A3D9CEEED86",
+      "hash": "50dad6aea034a9551e5fba75137911c143a78e6beae108e48a6b2dc5a282db97",
+      "bin": "biome"
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.9/biome-darwin-arm64",
+      "etag": "0x8DF4A3D9C6C5D54",
+      "hash": "7c046458c6505ebb043f2e3402f17fbe185bf311e288ed51ed80cc38b102c6f5",
+      "bin": "biome"
+    },
+    "aarch64_windows": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.9/biome-win32-arm64.exe",
+      "etag": "0x8DF4A3D9CA382EB",
+      "hash": "eb4dd23f78c449218ba0d014ec0220c2abb7992b40ef112306785c806a1c537e",
+      "bin": "biome.exe"
+    }
+  },
+  "2.6.8": {
+    "x86_64_linux_musl": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.8/biome-linux-x64-musl",
+      "etag": "0x8DF4325B311BD4F",
+      "hash": "babd16e0725f9c1bc55fa090c11cacd248c29026f61b7fceb7f3d2177313c822",
+      "bin": "biome"
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.8/biome-darwin-x64",
+      "etag": "0x8DF4325B264C94E",
+      "hash": "81fe7e521e010117fe6ef85f96ec4609e316059e630850084ac49a2e5a7b665a",
+      "bin": "biome"
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.8/biome-win32-x64.exe",
+      "etag": "0x8DF4325B35F95F8",
+      "hash": "4328e7468693a259474b8d6810899fafa4af3ef7ceec446d1b98553c8f7b3ace",
+      "bin": "biome.exe"
+    },
+    "aarch64_linux_musl": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.8/biome-linux-arm64-musl",
+      "etag": "0x8DF4325B33B2DE9",
+      "hash": "d0bffa012f42384fcd91bace89955724b6b29c4520d15d84d74caba76724afc5",
+      "bin": "biome"
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.8/biome-darwin-arm64",
+      "etag": "0x8DF4325B2E03229",
+      "hash": "16c2a522889a679768bafe463523aded030c51f17004cf5c579750422443fcc4",
+      "bin": "biome"
+    },
+    "aarch64_windows": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.8/biome-win32-arm64.exe",
+      "etag": "0x8DF4325B2D481B5",
+      "hash": "361f0cd899096988c9da346d8cd16947ef8d7f75b324cd0e1c0ac8554bab4764",
+      "bin": "biome.exe"
+    }
+  },
+  "2.6.7": {
+    "x86_64_linux_musl": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.7/biome-linux-x64-musl",
+      "etag": "0x8DF403D164F038E",
+      "hash": "fe70b466e8d7714131d4d86d3573aa795fe0223dbb47118eefdc6e5c7afd39be",
+      "bin": "biome"
+    },
+    "x86_64_macos": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.7/biome-darwin-x64",
+      "etag": "0x8DF403D16265A44",
+      "hash": "eecc983ea441eb10fc6045ed99bd2c113f7a05703fedbe4566970eff88cd19ef",
+      "bin": "biome"
+    },
+    "x86_64_windows": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.7/biome-win32-x64.exe",
+      "etag": "0x8DF403D16AC98B7",
+      "hash": "36725369c94245889e9b40ee12e7740563dd2e98fd9b95a62cd986deb9ec132e",
+      "bin": "biome.exe"
+    },
+    "aarch64_linux_musl": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.7/biome-linux-arm64-musl",
+      "etag": "0x8DF403D15B97D3C",
+      "hash": "82893447237903ad5fd5b18ce7b27fe5bdfffb874b21d68382c2b3f2ab8ad8e8",
+      "bin": "biome"
+    },
+    "aarch64_macos": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.7/biome-darwin-arm64",
+      "etag": "0x8DF403D1616C4A7",
+      "hash": "5ea2cd7d212b10132ee960ce480fc33aab761d0d6b658a1112c36c2657ed0957",
+      "bin": "biome"
+    },
+    "aarch64_windows": {
+      "url": "https://github.com/biomejs/biome/releases/download/%40biomejs/biome%402.6.7/biome-win32-arm64.exe",
+      "etag": "0x8DF403D179367B0",
+      "hash": "d016fdc0beeb265c8d9068584501334ee8e45a0480d8093e66abf6198f3e729b",
+      "bin": "biome.exe"
+    }
   },
   "2.6.6": {
     "x86_64_linux_musl": {

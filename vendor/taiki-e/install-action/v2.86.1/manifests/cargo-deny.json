@@ -23,7 +23,67 @@
     }
   },
   "latest": {
-    "version": "0.20.2"
+    "version": "0.22.1"
+  },
+  "0.22": {
+    "version": "0.22.1"
+  },
+  "0.22.1": {
+    "x86_64_linux_musl": {
+      "etag": "0x8DF4A461737F453",
+      "hash": "13f7e825e9cb811c2f8de63f29b0f45851dfb53004029f0f2501af524728364d"
+    },
+    "x86_64_windows": {
+      "etag": "0x8DF4A4645488D85",
+      "hash": "b8d7e473f54c328cc528ef8aea221c40b5ccac3d63844aa056f86ed0886800a2"
+    },
+    "aarch64_linux_musl": {
+      "etag": "0x8DF4A461A6E6007",
+      "hash": "0bac0838a1653ce693e4602b8634d15ca179edd2198e438af9c35ab1c551d509"
+    },
+    "aarch64_macos": {
+      "etag": "0x8DF4A461D5BCFFA",
+      "hash": "2afa2d672d2b2ee012835528d0c2acb73693ee973a8dc377db0e09d7d8dee9a2"
+    }
+  },
+  "0.22.0": {
+    "x86_64_linux_musl": {
+      "etag": "0x8DF4659D50D5316",
+      "hash": "98c56e6a408bfa5c3c60744b6015aaa6aa08f743fdeb88386d06fca035bb1786"
+    },
+    "x86_64_windows": {
+      "etag": "0x8DF465A019B6C58",
+      "hash": "a85b270b4aa28633d2cb2be97fccd4518ccb783014914e99463e75468cb3183c"
+    },
+    "aarch64_linux_musl": {
+      "etag": "0x8DF4659D15AFC3C",
+      "hash": "4818d44cdcac285776336504fca722493ab634d3377b94a462e98aad3f41484a"
+    },
+    "aarch64_macos": {
+      "etag": "0x8DF4659E488174B",
+      "hash": "aa23e2f32eaf0b92efb36de3fc925f3e1b841fdafcc555ddab43d4d146cec251"
+    }
+  },
+  "0.21": {
+    "version": "0.21.0"
+  },
+  "0.21.0": {
+    "x86_64_linux_musl": {
+      "etag": "0x8DF43EE21C9F9F5",
+      "hash": "a2170b854ff697e79e39c4c538981c9c1bdd803addbae6719a4cb66b4585a903"
+    },
+    "x86_64_windows": {
+      "etag": "0x8DF43EE5B83848F",
+      "hash": "8c445ef95217269d3cee234b18e2f543f8f1653f4a9801d9439df24bfcef4824"
+    },
+    "aarch64_linux_musl": {
+      "etag": "0x8DF43EE293A3108",
+      "hash": "47cc5d88d43cd568028080fece02d729f56f0ff8e6c168563ce6589e3c0f4738"
+    },
+    "aarch64_macos": {
+      "etag": "0x8DF43EE5F590A01",
+      "hash": "c99a789160775ada8cb54aed72cfdae5a9b72e27434f8868d17c9634c3f52425"
+    }
   },
   "0.20": {
     "version": "0.20.2"
