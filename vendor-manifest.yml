@@ -961,9 +961,9 @@ actions:
     upstream: taiki-e/install-action
 
   - name: zizmorcore/zizmor-action/v0.5.4
-    ref: v0.8.1
+    ref: v0.9.2
     ref_type: tag
-    sha: 45d7276c9ca790aabd705e31ca99c6185c3e76dd
+    sha: 1b4550e929643b8b26a62303c6bd64814271a4f1
     exclude: []
     notes: >-
       whole repository kept (apart from repo-wide defaults): action.yml uses the action directory
