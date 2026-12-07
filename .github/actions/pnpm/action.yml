@@ -15,7 +15,7 @@ runs:
   using: "composite"
   steps:
     - name: Set up pnpm
-      uses: wevm/actions/vendor/pnpm/action-setup/v6@a5849eac6e2c54d31453e0c79c3db03afb7331ff # upstream v6.1.1
+      uses: wevm/actions/vendor/pnpm/action-setup/v6@a48ae01b0813ecd847b1edfaaff27c7271c9a6fb # upstream v6.1.1
 
     - name: Set up node with cache
       if: ${{ inputs.skip-cache != 'true' }}
