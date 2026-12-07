@@ -21,7 +21,227 @@
     }
   },
   "latest": {
-    "version": "0.39.3"
+    "version": "0.43.0"
+  },
+  "0.43": {
+    "version": "0.43.0"
+  },
+  "0.43.0": {
+    "x86_64_linux_musl": {
+      "etag": "0x8DF4B076CE25FFA",
+      "hash": "dda7f381ad4429b0a788b888e646989554246c0116e93b7cf577b1ed1e8864c5"
+    },
+    "x86_64_macos": {
+      "etag": "0x8DF4B076E3BAB4A",
+      "hash": "0bba67c8d4a213dbfd57c0355c3fe79eb0bf5eee059b781e9e515adc0c375851"
+    },
+    "x86_64_windows": {
+      "etag": "0x8DF4B076CE90F2F",
+      "hash": "75fc30b50ef3e0e2e2b6e888587cd322ea8aba3959e5e3387a1db613e2411b61"
+    },
+    "aarch64_linux_musl": {
+      "etag": "0x8DF4B076DF3DF45",
+      "hash": "28994fff7f72ddb9bc3db693ac02bd02bd10673d2d4bb5a1e11bf1a0a3c62feb"
+    },
+    "aarch64_macos": {
+      "etag": "0x8DF4B076D4B80D0",
+      "hash": "f98de69865bcf87fa0f04635ed1e086e0a7f15e81a3d5117a2343a3cb592c262"
+    },
+    "aarch64_windows": {
+      "etag": "0x8DF4B076E2455A2",
+      "hash": "354d2198cfcfe11ba58fd6dcee9e06b3b6248a05045582f005070fad0ef56287"
+    }
+  },
+  "0.42": {
+    "version": "0.42.3"
+  },
+  "0.42.3": {
+    "x86_64_linux_musl": {
+      "etag": "0x8DF48193233235F",
+      "hash": "31d647c75daa4924f5d5b2fe48b3be8e54a910494d5f278039899a36653037f7"
+    },
+    "x86_64_macos": {
+      "etag": "0x8DF4819312067E1",
+      "hash": "775cb522b2d2c3d6b1ee380f10dfecba9660fbd8b5d01e625fb709b2d067a127"
+    },
+    "x86_64_windows": {
+      "etag": "0x8DF48193135150B",
+      "hash": "fe91e273b60d3fdcf2df0361519b6b5d15efd11ab4f2f77761db1df277ce9557"
+    },
+    "aarch64_linux_musl": {
+      "etag": "0x8DF4819310BC2B1",
+      "hash": "597c2b74e4f19a7ee1aead1c968a2bf2a6b409581721bef9c298b5c660af6860"
+    },
+    "aarch64_macos": {
+      "etag": "0x8DF481932335E52",
+      "hash": "c851191eaa0e9464be97d9f0a2a7c4a4904f834a3a9c420f604e2f1e339275e6"
+    },
+    "aarch64_windows": {
+      "etag": "0x8DF48193259210B",
+      "hash": "40e8f79afbd227f2b40bbb7f66bb0f0ee0cf1bf93410c1118d7924d9313c5075"
+    }
+  },
+  "0.42.2": {
+    "x86_64_linux_musl": {
+      "etag": "0x8DF480AA42C201C",
+      "hash": "cad3002c16acd96dac8e4f86c203993da357d98b3539a6d269b781db05a074ad"
+    },
+    "x86_64_macos": {
+      "etag": "0x8DF480AA51F843C",
+      "hash": "f674fd7013d7159f46a6a61d9af563b85512da7841a28e6caf998009e4fe18dd"
+    },
+    "x86_64_windows": {
+      "etag": "0x8DF480AA424E4F9",
+      "hash": "128738297627b713bf8a9fd512d58396aca92f9b95b80c40b32130c03eb32b34"
+    },
+    "aarch64_linux_musl": {
+      "etag": "0x8DF480AA42386F0",
+      "hash": "0ad14d9bf904a1dfb295a45d7ce1a757bde286cc665ad93f2a4ba641294f77a0"
+    },
+    "aarch64_macos": {
+      "etag": "0x8DF480AA50779D7",
+      "hash": "dd56c21fc70404db5cfba74d4580c46a0bd32d484d9917dee21c4cbc2dff194c"
+    },
+    "aarch64_windows": {
+      "etag": "0x8DF480AA528856C",
+      "hash": "f9ae07c6dd1793735cc1caa4dff80873994617d2b3ceaa1621de3dc897c1fac5"
+    }
+  },
+  "0.42.1": {
+    "x86_64_linux_musl": {
+      "etag": "0x8DF46968AF3B842",
+      "hash": "76578241d8696fe5eef5534fb7d9500ca94bb7db6739061ea24afa4705108659"
+    },
+    "x86_64_macos": {
+      "etag": "0x8DF46968BEC6269",
+      "hash": "133aa72791532dcd7f8c5d17481466b2211427462e2678854a407ab73e871143"
+    },
+    "x86_64_windows": {
+      "etag": "0x8DF46968BDC2191",
+      "hash": "f47709e458103bdc3b77bdf93fce643b733613bca686bfb52def5af407e1d687"
+    },
+    "aarch64_linux_musl": {
+      "etag": "0x8DF46968AEC9453",
+      "hash": "308d2c272635ed5c5b2cbd8ffd7e20f0bc9ace1aaeb636fe6237d6ab22407e92"
+    },
+    "aarch64_macos": {
+      "etag": "0x8DF46968BE03B04",
+      "hash": "7649c0c0cd541a9be9f924b122ef42f15a1f609fc6f119c2e4b369c0c0241f62"
+    },
+    "aarch64_windows": {
+      "etag": "0x8DF46968AE7431A",
+      "hash": "7a8120637777bf0bca78c11b47c324c019836daea4223e1706ca9300949cc5fd"
+    }
+  },
+  "0.42.0": {
+    "x86_64_linux_musl": {
+      "etag": "0x8DF46665181F861",
+      "hash": "70bb0178c3a4edd2e6fc336b30e7f308803a64ec12e06fff154c8637ee01b713"
+    },
+    "x86_64_macos": {
+      "etag": "0x8DF466652DA9C77",
+      "hash": "7433aa8281f284d8ec2b5430b17a435a7348e8d9c44744c80adb194c0934ddec"
+    },
+    "x86_64_windows": {
+      "etag": "0x8DF4666519A470C",
+      "hash": "0442106d4b9287b84db779faa81f58e250943346da612f85ff14d2a2a1a398e0"
+    },
+    "aarch64_linux_musl": {
+      "etag": "0x8DF46665261D5B3",
+      "hash": "7087ec52250f9485bbbdf0b62e58be8d792973d5d6f230e17b0985c55f97f619"
+    },
+    "aarch64_macos": {
+      "etag": "0x8DF4666516220C6",
+      "hash": "7a51246a0aee5f6c70e33a3d968fd7779e83b677fd5ad46bc1c89f6613f9eff0"
+    },
+    "aarch64_windows": {
+      "etag": "0x8DF4666529F83A1",
+      "hash": "db37d0fc258359e395bf7c011532f9c665283a0f5fa33507420d645bd157f241"
+    }
+  },
+  "0.41": {
+    "version": "0.41.0"
+  },
+  "0.41.0": {
+    "x86_64_linux_musl": {
+      "etag": "0x8DF425277B50D3D",
+      "hash": "17b9ca0f23c4f926bac3814393684acc81dc40e2f8fffd28812e4bf885d4269f"
+    },
+    "x86_64_macos": {
+      "etag": "0x8DF425279444E99",
+      "hash": "fc40e65a8a532151e080a8a562d6903fc1a362d274ab496341fc532822dda27d"
+    },
+    "x86_64_windows": {
+      "etag": "0x8DF425277ABC8CB",
+      "hash": "32b2df18dab0f5481bc20271bae03421f54e78e0b57b0b772f3ff10278efe2b6"
+    },
+    "aarch64_linux_musl": {
+      "etag": "0x8DF4252777E71D5",
+      "hash": "3ff590d05aa3ee42b9608f871ae14ae8bc1f90a594c06f3820079f498d9b0cac"
+    },
+    "aarch64_macos": {
+      "etag": "0x8DF42527927EDA7",
+      "hash": "9d8c3efb19e4a307743fd4b046b736441c61959e5b6de58d1ee3472b2791c8d3"
+    },
+    "aarch64_windows": {
+      "etag": "0x8DF4252791A5427",
+      "hash": "83b07c4ca15dafdfb21cb391813f677c666d430b33b79c6fb3c45eba8c750d1b"
+    }
+  },
+  "0.40": {
+    "version": "0.40.1"
+  },
+  "0.40.1": {
+    "x86_64_linux_musl": {
+      "etag": "0x8DF410AE0052BCA",
+      "hash": "22d29c3184043eee53a6fc759fd4acc42095c030db9c4765199580bd85d20678"
+    },
+    "x86_64_macos": {
+      "etag": "0x8DF410ADEF406F1",
+      "hash": "4f753456eee5826259f382be5dc86426c1840f671b357dd7210c9bb42c689895"
+    },
+    "x86_64_windows": {
+      "etag": "0x8DF410ADF754FC7",
+      "hash": "4d0f9a120e7f9dd97fd7094f29f7e42bd6fca179bc22f5c3ad6e8c1ff98d4885"
+    },
+    "aarch64_linux_musl": {
+      "etag": "0x8DF410ADE7F5A1A",
+      "hash": "af443085bdf9baea3197804dd0b5671b83c37cc2fc7497e3356746159ee565fe"
+    },
+    "aarch64_macos": {
+      "etag": "0x8DF410ADE627CB2",
+      "hash": "37f6464b47eff8aca0a9907068bbcff99dd21b0e2db2e97d9ca286fc1b97f116"
+    },
+    "aarch64_windows": {
+      "etag": "0x8DF410ADFD50595",
+      "hash": "9d06b5d0116bc297482cd6183cc62b55cc163232afc51486dcb2065243e6333f"
+    }
+  },
+  "0.40.0": {
+    "x86_64_linux_musl": {
+      "etag": "0x8DF405057C95EA2",
+      "hash": "1b1f5ab50db8fc5158d3fb72e5fcc1e2e01cd39ba3afb7209546b2ce1bd66272"
+    },
+    "x86_64_macos": {
+      "etag": "0x8DF4050565F54F9",
+      "hash": "5e45434df042aef3fa161c44038e5f4d300e39dbe2b9ecc24fccc4ef511b1ad2"
+    },
+    "x86_64_windows": {
+      "etag": "0x8DF40505793025C",
+      "hash": "7acb88b026b6219218502e40bef607fe0f074b943f0ec79861612888e791fd45"
+    },
+    "aarch64_linux_musl": {
+      "etag": "0x8DF4050569ABB9B",
+      "hash": "3968fb2dea91f7fe0e3856a2be39489041056fdab812f4e4322e16a421c3a1ff"
+    },
+    "aarch64_macos": {
+      "etag": "0x8DF4050564229CF",
+      "hash": "0befa3cb558cd4fb79b1a9fb9b5e41c012f90431b27d676fd98ceba2ae371893"
+    },
+    "aarch64_windows": {
+      "etag": "0x8DF405057C654D7",
+      "hash": "72ffa22bb8df9df94469018487b13f332db360604211372dac2fef89b46e66be"
+    }
   },
   "0.39": {
     "version": "0.39.3"
