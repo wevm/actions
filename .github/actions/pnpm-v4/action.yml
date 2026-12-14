@@ -15,7 +15,7 @@ runs:
   using: "composite"
   steps:
     - name: Set up pnpm and install dependencies
-      uses: wevm/actions/.github/actions/pnpm@df23b93f707e67d22f284e171d1cba1aebc1e3ff # v1.0.1
+      uses: wevm/actions/.github/actions/pnpm@a48ae01b0813ecd847b1edfaaff27c7271c9a6fb # v1.0.1
       with:
         node-version: ${{ inputs.node-version }}
         skip-cache: ${{ inputs.skip-cache }}
