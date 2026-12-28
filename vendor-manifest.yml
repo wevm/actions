@@ -268,9 +268,9 @@ actions:
     strip_dev_dependencies: true
 
   - name: changesets/action/v2
-    ref: v2.1.2
+    ref: v2.2.0
     ref_type: tag
-    sha: ae32849d5ba541f9ae29e40e22a623bc13562f51
+    sha: 8e7ff653316c02f4d48119ea3c54515d9625d65a
     upstream: changesets/action
     strip_dev_dependencies: true
     exclude:
